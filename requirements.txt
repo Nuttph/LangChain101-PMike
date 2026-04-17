@@ -1,0 +1,16 @@
+# Core Frameworks
+langgraph
+langchain
+langchain-community
+
+# LLM Providers (เลือกตามที่คุณใช้งาน)
+# langchain-openai        # สำหรับ GPT-4, GPT-3.5
+# langchain-anthropic   # สำหรับ Claude
+langchain-google-genai # สำหรับ Gemini
+
+# Utilities
+python-dotenv           # สำหรับโหลด API Keys จากไฟล์ .env
+# tavily-python           # สำหรับการทำ Search Tools (ยอดนิยมใน LangGraph)
+# pandas                  # สำหรับจัดการดาต้า
+
+langgraph-cli[inmem]
